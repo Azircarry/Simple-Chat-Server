@@ -1,0 +1,47 @@
+[
+{
+  "directory": "/home/azir/chat/build/src/server",
+  "command": "/usr/bin/g++   -I/home/azir/chat/include -I/home/azir/chat/include/server -I/home/azir/chat/include/server/db -I/home/azir/chat/thirdparty  -g -g   -o CMakeFiles/chatserver.dir/chatserver.cpp.o -c /home/azir/chat/src/server/chatserver.cpp",
+  "file": "/home/azir/chat/src/server/chatserver.cpp"
+},
+{
+  "directory": "/home/azir/chat/build/src/server",
+  "command": "/usr/bin/g++   -I/home/azir/chat/include -I/home/azir/chat/include/server -I/home/azir/chat/include/server/db -I/home/azir/chat/thirdparty  -g -g   -o CMakeFiles/chatserver.dir/chatservice.cpp.o -c /home/azir/chat/src/server/chatservice.cpp",
+  "file": "/home/azir/chat/src/server/chatservice.cpp"
+},
+{
+  "directory": "/home/azir/chat/build/src/server",
+  "command": "/usr/bin/g++   -I/home/azir/chat/include -I/home/azir/chat/include/server -I/home/azir/chat/include/server/db -I/home/azir/chat/thirdparty  -g -g   -o CMakeFiles/chatserver.dir/friendmodel.cpp.o -c /home/azir/chat/src/server/friendmodel.cpp",
+  "file": "/home/azir/chat/src/server/friendmodel.cpp"
+},
+{
+  "directory": "/home/azir/chat/build/src/server",
+  "command": "/usr/bin/g++   -I/home/azir/chat/include -I/home/azir/chat/include/server -I/home/azir/chat/include/server/db -I/home/azir/chat/thirdparty  -g -g   -o CMakeFiles/chatserver.dir/groupmodel.cpp.o -c /home/azir/chat/src/server/groupmodel.cpp",
+  "file": "/home/azir/chat/src/server/groupmodel.cpp"
+},
+{
+  "directory": "/home/azir/chat/build/src/server",
+  "command": "/usr/bin/g++   -I/home/azir/chat/include -I/home/azir/chat/include/server -I/home/azir/chat/include/server/db -I/home/azir/chat/thirdparty  -g -g   -o CMakeFiles/chatserver.dir/main.cpp.o -c /home/azir/chat/src/server/main.cpp",
+  "file": "/home/azir/chat/src/server/main.cpp"
+},
+{
+  "directory": "/home/azir/chat/build/src/server",
+  "command": "/usr/bin/g++   -I/home/azir/chat/include -I/home/azir/chat/include/server -I/home/azir/chat/include/server/db -I/home/azir/chat/thirdparty  -g -g   -o CMakeFiles/chatserver.dir/offlinemessage.cpp.o -c /home/azir/chat/src/server/offlinemessage.cpp",
+  "file": "/home/azir/chat/src/server/offlinemessage.cpp"
+},
+{
+  "directory": "/home/azir/chat/build/src/server",
+  "command": "/usr/bin/g++   -I/home/azir/chat/include -I/home/azir/chat/include/server -I/home/azir/chat/include/server/db -I/home/azir/chat/thirdparty  -g -g   -o CMakeFiles/chatserver.dir/usermodel.cpp.o -c /home/azir/chat/src/server/usermodel.cpp",
+  "file": "/home/azir/chat/src/server/usermodel.cpp"
+},
+{
+  "directory": "/home/azir/chat/build/src/server",
+  "command": "/usr/bin/g++   -I/home/azir/chat/include -I/home/azir/chat/include/server -I/home/azir/chat/include/server/db -I/home/azir/chat/thirdparty  -g -g   -o CMakeFiles/chatserver.dir/db/db.cpp.o -c /home/azir/chat/src/server/db/db.cpp",
+  "file": "/home/azir/chat/src/server/db/db.cpp"
+},
+{
+  "directory": "/home/azir/chat/build/src/client",
+  "command": "/usr/bin/g++   -I/home/azir/chat/include -I/home/azir/chat/include/server -I/home/azir/chat/include/server/db -I/home/azir/chat/thirdparty  -g -g   -o CMakeFiles/client.dir/main.cpp.o -c /home/azir/chat/src/client/main.cpp",
+  "file": "/home/azir/chat/src/client/main.cpp"
+}
+]

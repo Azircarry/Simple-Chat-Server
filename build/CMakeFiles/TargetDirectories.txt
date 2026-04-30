@@ -1,0 +1,10 @@
+/home/azir/chat/build/CMakeFiles/rebuild_cache.dir
+/home/azir/chat/build/CMakeFiles/edit_cache.dir
+/home/azir/chat/build/src/CMakeFiles/rebuild_cache.dir
+/home/azir/chat/build/src/CMakeFiles/edit_cache.dir
+/home/azir/chat/build/src/server/CMakeFiles/rebuild_cache.dir
+/home/azir/chat/build/src/server/CMakeFiles/edit_cache.dir
+/home/azir/chat/build/src/server/CMakeFiles/chatserver.dir
+/home/azir/chat/build/src/client/CMakeFiles/rebuild_cache.dir
+/home/azir/chat/build/src/client/CMakeFiles/edit_cache.dir
+/home/azir/chat/build/src/client/CMakeFiles/client.dir
